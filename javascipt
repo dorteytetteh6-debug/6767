@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Carol’s Math Helper</title>
+</head>
+<body>
+  <h2>Sum and Trigonometric Functions</h2>
+
+  <script>
+    // Function to find sum of numbers
+    function findSum(...nums) {
+      let total = 0;
+      for (let i = 0; i < nums.length; i++) {
+        total += nums[i];
+      }
+      return total;
+    }
+
+    // Function to print trigonometric values
+    function trigValues(angle = 0) {
+      let rad = angle * (Math.PI / 180);
+      document.write("Angle: " + angle + " degrees<br>");
+      document.write("Sine: " + Math.sin(rad).toFixed(3) + "<br>");
+      document.write("Cosine: " + Math.cos(rad).toFixed(3) + "<br>");
+      document.write("Tangent: " + Math.tan(rad).toFixed(3) + "<br>");
+    }
+
+    // Example output
+    let result = findSum(5, 10, 15, 20);
+    document.write("Sum of numbers: " + result + "<br><br>");
+
+    trigValues(45);
+  </script>
+
+</body>
+</html>
